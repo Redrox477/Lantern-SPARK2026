@@ -1,0 +1,8 @@
+Dumper
+Excavator
+Wheel loader
+Dozer/Grader
+Drill rig
+Light vehicle
+Person
+Obstacle

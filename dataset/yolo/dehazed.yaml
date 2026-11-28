@@ -1,0 +1,12 @@
+path: "C:/Projects/Lanterns - Spark 2026/dataset/yolo"
+train: images/train
+val: images/val_dehazed
+names:
+  0: Dumper
+  1: Excavator
+  2: Wheel loader
+  3: Dozer/Grader
+  4: Drill rig
+  5: Light vehicle
+  6: Person
+  7: Obstacle
